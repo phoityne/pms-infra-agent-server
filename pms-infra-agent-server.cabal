@@ -8,7 +8,7 @@ name:               pms-infra-agent-server
 -- PVP summary:     +-+------- breaking API changes
 --                  | | +----- non-breaking API additions
 --                  | | | +--- code changes with no API change
-version:            0.0.2.0
+version:            0.0.3.0
 
 -- A short (one-line) description of the package.
 synopsis:           pms-infra-agent-server
@@ -20,7 +20,7 @@ license:            Apache-2.0
 license-file:       LICENSE
 author:             phoityne.hs@gmail.com
 maintainer:         phoityne.hs@gmail.com
-copyright:          2025-2026 phoityne.hs@gmail.com
+copyright:          2025-2027 phoityne.hs@gmail.com
 category:           AI
 build-type:         Simple
 homepage:           https://github.com/phoityne/pms-infra-agent-server
@@ -86,7 +86,7 @@ test-suite pms-infra-agent-server-test
     hs-source-dirs:   test
     main-is:          Spec.hs
     other-extensions: LambdaCase
-    ghc-options:      -Wno-missing-home-modules
+    ghc-options:      -Wno-missing-home-modules -threaded
     build-depends:
         base >= 4.18 && < 5,
         hspec,
